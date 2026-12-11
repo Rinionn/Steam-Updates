@@ -1,567 +1,561 @@
 {
-  "generatedAt": "2026-12-11T01:33:18.190Z",
+  "generatedAt": "2026-12-11T17:05:22.881Z",
   "items": [
     {
-      "id": "steam-news-a67cb3ec2",
-      "title": "Asteroid Lanes",
+      "id": "steam-news-8e528a0ae",
+      "title": "Down to Business",
       "kind": "new_release",
-      "url": "https://store.steampowered.com/app/5280900/Asteroid_Lanes/?snr=1_7_7_230_150_1",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5280900/3074efcd843fc134556321478d96d0e1ddd38934/capsule_231x87.jpg?t=1796951220",
+      "url": "https://store.steampowered.com/app/5254470/Down_to_Business/?snr=1_7_7_230_150_1",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5254470/12ef343df5049a89449886d4746e497d449b3d55/capsule_231x87.jpg?t=1797008713",
       "categories": [
-        "Strateji",
         "Simülasyon"
       ]
     },
     {
-      "id": "steam-news-8d60277f2",
-      "title": "STEEL WING: WEAVEBREAKER",
+      "id": "steam-news-7885cd2ed",
+      "title": "HordeFall",
       "kind": "new_release",
-      "url": "https://store.steampowered.com/app/5367790/STEEL_WING_WEAVEBREAKER/?snr=1_7_7_230_150_2",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5367790/f97851eb0bfa9e2d328fd69ee7f8b1b85068e833/capsule_231x87.jpg?t=1796951038",
+      "url": "https://store.steampowered.com/app/4898690/HordeFall/?snr=1_7_7_230_150_2",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4898690/fc75a6d09bbaeddf9382f8b17b245e4532a04b13/capsule_231x87.jpg?t=1797008543",
+      "categories": [
+        "Gündelik",
+        "Simülasyon"
+      ]
+    },
+    {
+      "id": "steam-news-a527bf05f",
+      "title": "Ember & Tide",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/5632120/Ember_Tide/?snr=1_7_7_230_150_3",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5632120/462af60b6cd783ff5f9957e442bf528e781d0088/capsule_231x87.jpg?t=1797008543",
+      "categories": [
+        "Gündelik"
+      ]
+    },
+    {
+      "id": "steam-news-704e8b090",
+      "title": "Tidy Bakery",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/5322140/Tidy_Bakery/?snr=1_7_7_230_150_4",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5322140/fdaca5c82b814f63b4151b9852dd24cf1ab8c674/capsule_231x87.jpg?t=1797008522",
       "categories": []
     },
     {
-      "id": "steam-news-8875d4c39",
-      "title": "Tilelings!",
+      "id": "steam-news-2cfb7f579",
+      "title": "Tiny Winter Market",
       "kind": "new_release",
-      "url": "https://store.steampowered.com/app/4427620/Tilelings/?snr=1_7_7_230_150_3",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4427620/e4ae633ca799be4aaff7a22a3e76054fe50f80ac/capsule_231x87.jpg?t=1796950822",
+      "url": "https://store.steampowered.com/app/5544770/Tiny_Winter_Market/?snr=1_7_7_230_150_5",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5544770/4ce0c5dc29c72ad2b7232dc217d6d22160d364c0/capsule_231x87.jpg?t=1797008496",
       "categories": [
-        "Gündelik",
-        "Çok Oyunculu"
-      ]
-    },
-    {
-      "id": "steam-news-6240b6bae",
-      "title": "Glyphos",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/5008820/Glyphos/?snr=1_7_7_230_150_4",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5008820/683e64592f19cc2e5a6150be08e61887327a35a6/capsule_231x87.jpg?t=1796950124",
-      "categories": [
-        "Gündelik",
-        "Strateji"
-      ]
-    },
-    {
-      "id": "steam-news-26a73c78c",
-      "title": "Replay Rumble",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/5127840/Replay_Rumble/?snr=1_7_7_230_150_5",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5127840/29a1359e4879322d1ce3bdf1cb0eeab69d170c8d/capsule_231x87.jpg?t=1796950024",
-      "categories": [
-        "Aksiyon"
-      ]
-    },
-    {
-      "id": "steam-news-1c960531a",
-      "title": "Ten Million Ducks",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/5549260/Ten_Million_Ducks/?snr=1_7_7_230_150_6",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5549260/cdcb61a7d34ade7e5e582338d81775cc4d20e1bf/capsule_231x87.jpg?t=1796949938",
-      "categories": [
-        "Gündelik",
-        "Simülasyon"
-      ]
-    },
-    {
-      "id": "steam-news-b3eb1c02a",
-      "title": "SUSPECIES",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/4932310/SUSPECIES/?snr=1_7_7_230_150_7",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4932310/4e2f8c71e2a82225b7b81f10c6c7990846c9f5b7/capsule_231x87.jpg?t=1796949082",
-      "categories": [
-        "Çok Oyunculu"
-      ]
-    },
-    {
-      "id": "steam-news-f27e9a1b5",
-      "title": "Parts Survivor",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/5332030/Parts_Survivor/?snr=1_7_7_230_150_8",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5332030/68eaf27b83609cb9ca27c6901ff7688bf7221155/capsule_231x87.jpg?t=1796948706",
-      "categories": [
-        "Gündelik",
-        "Aksiyon"
-      ]
-    },
-    {
-      "id": "steam-news-5dc2205b5",
-      "title": "Until somewhere",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/4931460/Until_somewhere/?snr=1_7_7_230_150_9",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4931460/d712d17a987d1cd98a0a00524c9bfc40adf3d6ba/capsule_231x87.jpg?t=1796948491",
-      "categories": [
-        "Aksiyon",
-        "Macera"
-      ]
-    },
-    {
-      "id": "steam-news-828fb1958",
-      "title": "Void Drive",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/5580080/Void_Drive/?snr=1_7_7_230_150_10",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5580080/870ba1056e82a9e533cda69780af69fd2a8f4dd7/capsule_231x87.jpg?t=1796948452",
-      "categories": [
-        "Aksiyon"
-      ]
-    },
-    {
-      "id": "steam-news-ae33820b2",
-      "title": "Alphadia F",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/4961100/Alphadia_F/?snr=1_7_7_230_150_11",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4961100/b3ae2b68aa0f5a64d3e57317011d224d34e27020/capsule_231x87.jpg?t=1796947818",
-      "categories": [
-        "RPG"
-      ]
-    },
-    {
-      "id": "steam-news-e4ebc12c4",
-      "title": "Natsuno Kanata -PROLOGUE-",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/5482550/Natsuno_Kanata_PROLOGUE/?snr=1_7_7_230_150_12",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5482550/85c2d26230cd50c4f46a7adb5d4bd816c87275a8/capsule_231x87.jpg?t=1796948525",
-      "categories": [
-        "Macera",
-        "Anime"
-      ]
-    },
-    {
-      "id": "steam-news-1361f1cd1",
-      "title": "Gofoot",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/4925690/Gofoot/?snr=1_7_7_230_150_13",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4925690/ad9fef53d796473f0c83bca9b7facc576f70812e/capsule_231x87.jpg?t=1796947219",
-      "categories": [
-        "Strateji",
-        "Spor"
-      ]
-    },
-    {
-      "id": "steam-news-768c36dc4",
-      "title": "Fragment Collapse",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/4156300/Fragment_Collapse/?snr=1_7_7_230_150_14",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4156300/cd04154681c7b0a9f06053a7f8eeeb3aed0520c7/capsule_231x87.jpg?t=1796947213",
-      "categories": [
-        "Gündelik",
-        "Strateji"
-      ]
-    },
-    {
-      "id": "steam-news-b9b36388c",
-      "title": "Gold Below",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/5449650/Gold_Below/?snr=1_7_7_230_150_15",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5449650/b1606a98ad8435aad7fd52f8b8a1020d5003d3e3/capsule_231x87.jpg?t=1796946872",
-      "categories": [
-        "RPG",
-        "Strateji"
-      ]
-    },
-    {
-      "id": "steam-news-bbb7a88d6",
-      "title": "Androfoco",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/3771980/Androfoco/?snr=1_7_7_230_150_16",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3771980/01aa87f11aa9eef829d8d2703e5ee511d4648eb1/capsule_231x87.jpg?t=1796945977",
-      "categories": [
-        "Aksiyon"
-      ]
-    },
-    {
-      "id": "steam-news-1732b1450",
-      "title": "Cat Shelter Simulator",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/5592890/Cat_Shelter_Simulator/?snr=1_7_7_230_150_17",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5592890/b25056008d090d48b23462604ea43bb2efa4b5f8/capsule_231x87.jpg?t=1796945710",
-      "categories": [
-        "Simülasyon"
-      ]
-    },
-    {
-      "id": "steam-news-fc1ec9763",
-      "title": "Jungle Survivors",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/5606020/Jungle_Survivors/?snr=1_7_7_230_150_18",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5606020/8355b89e6ed0e58563b0e2c76bfd8c99c309b449/capsule_231x87.jpg?t=1796945698",
-      "categories": [
-        "Aksiyon"
-      ]
-    },
-    {
-      "id": "steam-news-d63425a33",
-      "title": "Word Gambits",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/5647490/Word_Gambits/?snr=1_7_7_230_150_19",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5647490/507ecebb86ebf236297b5c27849b35d3facc69b7/capsule_231x87.jpg?t=1796944841",
-      "categories": [
-        "Gündelik",
-        "Strateji",
-        "Tek Oyunculu"
-      ]
-    },
-    {
-      "id": "steam-news-078b4c566",
-      "title": "Sortman",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/5532860/Sortman/?snr=1_7_7_230_150_20",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5532860/61bbceff1e20976ee2466fb6751ab93195bd7045/capsule_231x87.jpg?t=1796944610",
-      "categories": [
-        "Gündelik",
-        "Simülasyon"
-      ]
-    },
-    {
-      "id": "steam-news-e8d140d7d",
-      "title": "Not My Dad",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/5155170/Not_My_Dad/?snr=1_7_7_230_150_21",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5155170/ee2a54be555b051986cb75d6c20a345c43d9ee75/capsule_231x87.jpg?t=1796948992",
-      "categories": [
-        "Korku"
-      ]
-    },
-    {
-      "id": "steam-news-4b4330a59",
-      "title": "Space Postal Service",
-      "kind": "new_release",
-      "url": "https://store.steampowered.com/app/4575400/Space_Postal_Service/?snr=1_7_7_230_150_22",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4575400/774c5acd4af23536dbf2590fbbff2b36d78c4611/capsule_231x87.jpg?t=1796943979",
-      "categories": [
-        "Macera",
         "Gündelik"
       ]
     },
     {
-      "id": "steam-news-34183fdc0",
-      "title": "Hoop Dynasty: Rise of a Legend",
+      "id": "steam-news-f4d8c872f",
+      "title": "Anvilrena",
       "kind": "new_release",
-      "url": "https://store.steampowered.com/app/4968700/Hoop_Dynasty_Rise_of_a_Legend/?snr=1_7_7_230_150_23",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4968700/44ff8bed85b0729f878744d88656b51c9a4f7585/capsule_231x87.jpg?t=1796946977",
+      "url": "https://store.steampowered.com/app/5640750/Anvilrena/?snr=1_7_7_230_150_6",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5640750/d99f9d13054770b94c7420027fc35d3318a87ff3/capsule_231x87.jpg?t=1797008474",
+      "categories": [
+        "Strateji"
+      ]
+    },
+    {
+      "id": "steam-news-e8a4793e9",
+      "title": "Mourning Tide",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/2799050/Mourning_Tide/?snr=1_7_7_230_150_7",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2799050/38ce9f900e52cf2cd6b9410132f4502a00ceb682/capsule_231x87.jpg?t=1797008464",
+      "categories": [
+        "Korku",
+        "Tek Oyunculu",
+        "Macera"
+      ]
+    },
+    {
+      "id": "steam-news-f73afcdd1",
+      "title": "Factory Time",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/4021110/Factory_Time/?snr=1_7_7_230_150_8",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4021110/c1b7b6191d14394e2ab9f54c167c06639fa91388/capsule_231x87.jpg?t=1797008413",
+      "categories": [
+        "Simülasyon"
+      ]
+    },
+    {
+      "id": "steam-news-388531f0c",
+      "title": "MMOS: MMO Simulator",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/4873130/MMOS_MMO_Simulator/?snr=1_7_7_230_150_9",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4873130/55defe7d4fe3cf2b6cab08500b888d26d3693546/capsule_231x87.jpg?t=1797008368",
+      "categories": [
+        "Simülasyon"
+      ]
+    },
+    {
+      "id": "steam-news-d49280308",
+      "title": "ThrottleWave: Powerboats",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/5302510/ThrottleWave_Powerboats/?snr=1_7_7_230_150_10",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5302510/dba5959a747b18ee8be5401ea68a1c810d04fbcd/capsule_231x87.jpg?t=1797008443",
+      "categories": [
+        "Yarış",
+        "Çok Oyunculu"
+      ]
+    },
+    {
+      "id": "steam-news-747d37267",
+      "title": "Media Mogul",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/5400210/Media_Mogul/?snr=1_7_7_230_150_11",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5400210/529e48c1701571e45d61ff52ef3b464bad0302be/capsule_231x87.jpg?t=1797007859",
       "categories": [
         "Simülasyon",
-        "Spor",
-        "Strateji",
-        "RPG"
+        "Strateji"
       ]
     },
     {
-      "id": "steam-news-5a4990fde",
-      "title": "STUCK",
+      "id": "steam-news-d8bf43ce0",
+      "title": "Dumpster Diving Simulator",
       "kind": "new_release",
-      "url": "https://store.steampowered.com/app/5544640/STUCK/?snr=1_7_7_230_150_24",
-      "dateLabel": "10 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5544640/cdcc603b29b3fa5ed281277ca5e4d2385d0f5cab/capsule_231x87.jpg?t=1796941516",
+      "url": "https://store.steampowered.com/app/3875750/Dumpster_Diving_Simulator/?snr=1_7_7_230_150_12",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3875750/f4c35a7150a64d1770d867286e37cf0717fce8e1/capsule_231x87.jpg?t=1797007757",
       "categories": [
-        "Gündelik"
+        "Simülasyon"
       ]
     },
     {
-      "id": "steam-news-631159a83",
-      "title": "Jurassic Paradise: No Escape",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5357700/Jurassic_Paradise_No_Escape/?snr=1_7_7_comingsoon_150_13",
+      "id": "steam-news-133ebd92c",
+      "title": "Sort My Money",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/5556920/Sort_My_Money/?snr=1_7_7_230_150_13",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5357700/70b3d41dea8440e5e5543a9350dbade4fcc875ee/capsule_231x87.jpg?t=1796937143",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5556920/1fd9de8710300fe0a754922f18b95b39fbf3340c/capsule_231x87.jpg?t=1797007460",
       "categories": [
-        "Çok Oyunculu"
+        "Gündelik",
+        "Simülasyon"
       ]
     },
     {
-      "id": "steam-news-dc532dbfe",
-      "title": "The Poker Saint",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/4413290/The_Poker_Saint/?snr=1_7_7_comingsoon_150_14",
+      "id": "steam-news-4ee29cb86",
+      "title": "Ecos de Valdrenne",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/5273550/Ecos_de_Valdrenne/?snr=1_7_7_230_150_14",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4413290/bdd8eeae977434a097f46c68ef1412e3466c8ef1/capsule_231x87.jpg?t=1796799310",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5273550/69f927c7a6ad2f724bb4f31044739b3da0012841/capsule_231x87.jpg?t=1797007323",
       "categories": [
-        "Çok Oyunculu",
-        "Korku",
         "RPG"
       ]
     },
     {
-      "id": "steam-news-bbe4b17fa",
-      "title": "Frozen Feathers",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/3867520/Frozen_Feathers/?snr=1_7_7_comingsoon_150_15",
+      "id": "steam-news-0c2a93a7f",
+      "title": "Code Fragment",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/5392810/Code_Fragment/?snr=1_7_7_230_150_15",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3867520/966a308ed43dabede0f3d2b0b0fbadcd06ae1409/capsule_231x87.jpg?t=1796194663",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5392810/9c98ce26a834ad78e725e84603f7784da86a6c8f/capsule_231x87.jpg?t=1797006992",
+      "categories": []
+    },
+    {
+      "id": "steam-news-85f6b416a",
+      "title": "Starcore Survivor",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/2361090/Starcore_Survivor/?snr=1_7_7_230_150_16",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2361090/615226ddbdfd7c3c6bc01dc8cc2fba18d74f06db/capsule_231x87.jpg?t=1797006942",
       "categories": [
-        "Çok Oyunculu",
-        "Aksiyon"
+        "Bağımsız"
       ]
     },
     {
-      "id": "steam-news-8cd601b00",
-      "title": "Sort The Pandas",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5563250/Sort_The_Pandas/?snr=1_7_7_comingsoon_150_16",
+      "id": "steam-news-0e26c4953",
+      "title": "Hair Stylist Simulator",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/5502010/Hair_Stylist_Simulator/?snr=1_7_7_230_150_17",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5563250/819c965634561f953d821fc4a8078bfdfbb44abd/capsule_231x87.jpg?t=1796940822",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5502010/2aad0c07c71aeb0986b3a20f3be27f9526cc2751/capsule_231x87.jpg?t=1797006654",
       "categories": [
-        "Gündelik"
+        "Gündelik",
+        "Tek Oyunculu",
+        "Simülasyon"
       ]
     },
     {
-      "id": "steam-news-dde23d391",
-      "title": "Swarmkeeper",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5094090/Swarmkeeper/?snr=1_7_7_comingsoon_150_17",
+      "id": "steam-news-881287edc",
+      "title": "The Invisible Ruins",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/5312340/The_Invisible_Ruins/?snr=1_7_7_230_150_18",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5094090/3845c963f1d91c5b447b1b6663279a92919ec9f9/capsule_231x87.jpg?t=1796612192",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5312340/eca92ced22825269e6e861ac994da0fad62f7b87/capsule_231x87.jpg?t=1797006342",
       "categories": [
         "Macera"
       ]
     },
     {
-      "id": "steam-news-f03008389",
-      "title": "KickingBottle",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5594690/KickingBottle/?snr=1_7_7_comingsoon_150_18",
+      "id": "steam-news-ecd461451",
+      "title": "War on Legrand: The Second Mugna Feud",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/5390100/War_on_Legrand_The_Second_Mugna_Feud/?snr=1_7_7_230_150_19",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5594690/673c837a9685c58ed47b67d3e63890bf1680897d/capsule_231x87.jpg?t=1796555799",
-      "categories": [
-        "Gündelik",
-        "Aksiyon"
-      ]
-    },
-    {
-      "id": "steam-news-5e24a2535",
-      "title": "Doctor",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5608660/Doctor/?snr=1_7_7_comingsoon_150_19",
-      "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5608660/15e7331a76eba7a7a9acfd77eeb58318c4f4d741/capsule_231x87.jpg?t=1796306600",
-      "categories": [
-        "RPG",
-        "Simülasyon"
-      ]
-    },
-    {
-      "id": "steam-news-a195d8dd6",
-      "title": "1985",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/3193700/1985/?snr=1_7_7_comingsoon_150_20",
-      "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3193700/2f8a821e3c2ab0b232855a1ae89fee6a5c0c3d39/capsule_231x87.jpg?t=1796675671",
-      "categories": [
-        "Çok Oyunculu",
-        "Strateji"
-      ]
-    },
-    {
-      "id": "steam-news-c7fe07e02",
-      "title": "Jiuyou: Scroll of the Netherworld",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5423650/Jiuyou_Scroll_of_the_Netherworld/?snr=1_7_7_comingsoon_150_21",
-      "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5423650/74c07834f3c789f9af8b7192cbfee6ca98fadb86/capsule_231x87.jpg?t=1796618900",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5390100/4611078ecca3e9b32cf27ce803d79c5a9bb030a7/capsule_231x87.jpg?t=1797006170",
       "categories": [
         "Strateji"
       ]
     },
     {
-      "id": "steam-news-d4e6da91b",
-      "title": "Rest in Order: Cozy Tomb Tidy Up",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5433010/Rest_in_Order_Cozy_Tomb_Tidy_Up/?snr=1_7_7_comingsoon_150_22",
+      "id": "steam-news-9179420be",
+      "title": "Contested Space: Core Defender",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/5499400/Contested_Space_Core_Defender/?snr=1_7_7_230_150_20",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5433010/9fa97b3d91df26cde24143ba7879fe072176dc21/capsule_231x87.jpg?t=1796925237",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5499400/e277c833e36fdc7e9f4e314c4a13659edbfb6efd/capsule_231x87.jpg?t=1797008489",
       "categories": [
-        "Gündelik",
-        "Korku"
-      ]
-    },
-    {
-      "id": "steam-news-3be5dbd78",
-      "title": "Golf Orbit",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5094770/Golf_Orbit/?snr=1_7_7_comingsoon_150_23",
-      "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5094770/51b25ca4f241af6b3e55912e8840240cf8a3b2eb/capsule_231x87.jpg?t=1794992609",
-      "categories": [
-        "Spor",
         "Gündelik"
       ]
     },
     {
-      "id": "steam-news-f36eeec53",
-      "title": "Pallas Prospect",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5127540/Pallas_Prospect/?snr=1_7_7_comingsoon_150_24",
+      "id": "steam-news-b1a36fc78",
+      "title": "Crafty Marbles",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/4682150/Crafty_Marbles/?snr=1_7_7_230_150_21",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5127540/ad3e3971a5f69ec8509269f0074e17c4376e0311/capsule_231x87.jpg?t=1796264441",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4682150/6fe67089c35584f4e03eaab2435b8219787a8b83/capsule_231x87.jpg?t=1797005266",
       "categories": [
-        "Strateji",
-        "Tek Oyunculu"
+        "Simülasyon"
       ]
     },
     {
-      "id": "steam-news-cf0c98c82",
-      "title": "破煞吧，大师！",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5508150/破煞吧大师/?snr=1_7_7_comingsoon_150_25",
+      "id": "steam-news-9ed93004d",
+      "title": "Sort The Cats",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/5278000/Sort_The_Cats/?snr=1_7_7_230_150_22",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5508150/9823dcd02cbdb70be1bc791805bd700161952d6a/capsule_231x87.jpg?t=1796732508",
-      "categories": [
-        "Gündelik",
-        "RPG",
-        "Strateji"
-      ]
-    },
-    {
-      "id": "steam-news-fa8c3938f",
-      "title": "Unbox Super Card",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/4966170/Unbox_Super_Card/?snr=1_7_7_comingsoon_150_26",
-      "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4966170/c2804d6fa3e879c982cd7b6638a5a9cd1aa9d01b/capsule_231x87.jpg?t=1796703334",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5278000/20c58bb313dec3ffc06d643a1598b7b996203253/capsule_231x87.jpg?t=1797005199",
       "categories": [
         "Gündelik",
-        "Tek Oyunculu"
+        "Simülasyon"
       ]
     },
     {
-      "id": "steam-news-cf80f7683",
+      "id": "steam-news-d826f55b3",
       "title": "Pigeon Agents",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5538620/Pigeon_Agents/?snr=1_7_7_comingsoon_150_27",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/5538620/Pigeon_Agents/?snr=1_7_7_230_150_23",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5538620/83aaf43f7e6739c3ec2f31f2c36499bd794f8427/capsule_231x87.jpg?t=1796056744",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5538620/83aaf43f7e6739c3ec2f31f2c36499bd794f8427/capsule_231x87.jpg?t=1797005143",
       "categories": [
         "Çok Oyunculu",
         "Oynaması Ücretsiz"
       ]
     },
     {
-      "id": "steam-news-f1c62be2d",
-      "title": "不可思议的魔塔",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5743530/不可思议的魔塔/?snr=1_7_7_comingsoon_150_28",
+      "id": "steam-news-57da98dbb",
+      "title": "Meowsical Nights: Cat Music Puzzles",
+      "kind": "new_release",
+      "url": "https://store.steampowered.com/app/3555660/Meowsical_Nights_Cat_Music_Puzzles/?snr=1_7_7_230_150_24",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5743530/c8b111c9dce8c243dcb6855590e28079435549a0/capsule_231x87.jpg?t=1796906652",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3555660/a250ce969b6d1d20f8b343d6e636677386510555/capsule_231x87.jpg?t=1797005084",
       "categories": [
-        "Strateji",
-        "RPG",
-        "Tek Oyunculu"
-      ]
-    },
-    {
-      "id": "steam-news-469d0ffa3",
-      "title": "YomiChoice",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5634890/YomiChoice/?snr=1_7_7_comingsoon_150_29",
-      "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5634890/c68b82b64a2499d05fd4128119272d5de1d08a39/capsule_231x87.jpg?t=1796669920",
-      "categories": [
-        "Çok Oyunculu",
         "Gündelik"
       ]
     },
     {
-      "id": "steam-news-a17094237",
-      "title": "GOGO!! CIRNO",
+      "id": "steam-news-826068bff",
+      "title": "Over The Gnome!",
       "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/2135880/GOGO_CIRNO/?snr=1_7_7_comingsoon_150_30",
+      "url": "https://store.steampowered.com/app/5140630/Over_The_Gnome/?snr=1_7_7_comingsoon_150_1",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2135880/fc24e6ae34c985f469a2111743daff9bbf0f951c/capsule_231x87.jpg?t=1796609986",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5140630/8db724c075266b20e2890e65cdd2150fc83bcf5c/capsule_231x87.jpg?t=1796837388",
       "categories": [
         "Aksiyon",
+        "Gündelik",
         "Tek Oyunculu"
       ]
     },
     {
-      "id": "steam-news-09c95d242",
-      "title": "Beyond the Curtains",
+      "id": "steam-news-d54c2e452",
+      "title": "Ratscension",
       "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/2648940/Beyond_the_Curtains/?snr=1_7_7_comingsoon_150_31",
+      "url": "https://store.steampowered.com/app/3381860/Ratscension/?snr=1_7_7_comingsoon_150_2",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2648940/capsule_231x87.jpg?t=1796714863",
-      "categories": [
-        "Anime"
-      ]
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3381860/33561343c395653d8dbaf76cdabd164aa9927281/capsule_231x87.jpg?t=1795919271",
+      "categories": []
     },
     {
-      "id": "steam-news-b84932ae2",
-      "title": "DeCube",
+      "id": "steam-news-65f2577c3",
+      "title": "Just Hanging Around",
       "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5478190/DeCube/?snr=1_7_7_comingsoon_150_32",
+      "url": "https://store.steampowered.com/app/3887210/Just_Hanging_Around/?snr=1_7_7_comingsoon_150_3",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5478190/2b00013731d21672a185a5ab05d7e62d8617f0fe/capsule_231x87.jpg?t=1796770319",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3887210/8f81ca026b3cb8e2f39227bac2f681c67aa295d5/capsule_231x87.jpg?t=1796669085",
       "categories": [
-        "Simülasyon"
-      ]
-    },
-    {
-      "id": "steam-news-ca73030f0",
-      "title": "Flightline: Airline Sim",
-      "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/4745300/Flightline_Airline_Sim/?snr=1_7_7_comingsoon_150_33",
-      "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4745300/2038413532c36bb6b18f0c6b06e71790583f6adb/capsule_231x87.jpg?t=1796898230",
-      "categories": [
-        "Bağımsız",
-        "Simülasyon",
+        "Gündelik",
         "Strateji"
       ]
     },
     {
-      "id": "steam-news-fc9a8570a",
-      "title": "Matchday: Player Career",
+      "id": "steam-news-2bae114db",
+      "title": "Keep Evading",
       "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5058570/Matchday_Player_Career/?snr=1_7_7_comingsoon_150_34",
+      "url": "https://store.steampowered.com/app/5370690/Keep_Evading/?snr=1_7_7_comingsoon_150_4",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5058570/40e96609400441093f73587e0fa1933505aa25bd/capsule_231x87.jpg?t=1792320271",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5370690/a9b8fcf79bbb63c5aec19c67631653459982c37f/capsule_231x87.jpg?t=1796333444",
       "categories": [
-        "Spor",
+        "Yarış",
+        "Aksiyon"
+      ]
+    },
+    {
+      "id": "steam-news-52fd50aba",
+      "title": "Wind and Cannon",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/5261300/Wind_and_Cannon/?snr=1_7_7_comingsoon_150_5",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5261300/21e97c8d8edd89da8205a21101d1dfdf22eab4c8/capsule_231x87.jpg?t=1796767721",
+      "categories": [
+        "Aksiyon",
+        "RPG",
         "Simülasyon"
       ]
     },
     {
-      "id": "steam-news-286964653",
-      "title": "WordSearch Kingdom",
+      "id": "steam-news-62080d841",
+      "title": "Video Haven Saturday: Tidy Up the Video Store",
       "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5536910/WordSearch_Kingdom/?snr=1_7_7_comingsoon_150_35",
+      "url": "https://store.steampowered.com/app/5569590/Video_Haven_Saturday_Tidy_Up_the_Video_Store/?snr=1_7_7_comingsoon_150_6",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5536910/6e03aaf74abe81e9c38febc21078b730785e4f56/capsule_231x87.jpg?t=1796562507",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5569590/61c478900bd55a0191e64867be5434b06bdef004/capsule_231x87.jpg?t=1796984449",
       "categories": [
+        "Gündelik",
+        "Simülasyon"
+      ]
+    },
+    {
+      "id": "steam-news-93d81e1df",
+      "title": "Demuck: Mud Cleanup Simulator",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/5570220/Demuck_Mud_Cleanup_Simulator/?snr=1_7_7_comingsoon_150_7",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5570220/10f334cb438bbbb1912ec236050886a10a2b3c8b/capsule_231x87.jpg?t=1796056070",
+      "categories": [
+        "Simülasyon"
+      ]
+    },
+    {
+      "id": "steam-news-e8f5554b9",
+      "title": "Hide & Prey",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/5584670/Hide_Prey/?snr=1_7_7_comingsoon_150_8",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5584670/c64a8fde0d5414214e0a226a6da06b3c96c174de/capsule_231x87.jpg?t=1796931357",
+      "categories": [
+        "Korku",
+        "Çok Oyunculu"
+      ]
+    },
+    {
+      "id": "steam-news-e7749c42c",
+      "title": "Planetary Wars",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/5528370/Planetary_Wars/?snr=1_7_7_comingsoon_150_9",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5528370/c5d68f71e4d6c9c82da11b2bb17a3ca66bbe3031/capsule_231x87.jpg?t=1796909489",
+      "categories": [
+        "Bağımsız",
+        "Aksiyon",
+        "Simülasyon"
+      ]
+    },
+    {
+      "id": "steam-news-e487b3cf2",
+      "title": "Breakpoint",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/5533070/Breakpoint/?snr=1_7_7_comingsoon_150_10",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5533070/990d1c8218fbaa5ef0d13f953e8b1e430f7855e9/capsule_231x87.jpg?t=1795330019",
+      "categories": [
+        "Strateji"
+      ]
+    },
+    {
+      "id": "steam-news-5ec1b5740",
+      "title": "Strange Plains",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/5586370/Strange_Plains/?snr=1_7_7_comingsoon_150_11",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5586370/cdde32dff1b291c743880f9d3d4ee44307157d1e/capsule_231x87.jpg?t=1796758756",
+      "categories": [
+        "Aksiyon",
+        "Macera"
+      ]
+    },
+    {
+      "id": "steam-news-fd3ea2b28",
+      "title": "Surviveroids",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/5613250/Surviveroids/?snr=1_7_7_comingsoon_150_12",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5613250/09ea960e65c9f7f52cba88a688b8bafebf7d00fb/capsule_231x87.jpg?t=1796599566",
+      "categories": [
+        "Aksiyon"
+      ]
+    },
+    {
+      "id": "steam-news-76293c8a1",
+      "title": "Let's Build Together",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/5551100/Lets_Build_Together/?snr=1_7_7_comingsoon_150_13",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5551100/d21d3e7480e9fd808a0a97c016bfc1868053654a/capsule_231x87.jpg?t=1793934987",
+      "categories": [
+        "Bağımsız",
+        "Simülasyon",
         "Gündelik"
       ]
     },
     {
-      "id": "steam-news-2e16bc1b4",
-      "title": "The Lords Next Door",
+      "id": "steam-news-68a2df3ee",
+      "title": "Kiosco Simulator",
       "kind": "coming_soon",
-      "url": "https://store.steampowered.com/app/5433480/The_Lords_Next_Door/?snr=1_7_7_comingsoon_150_36",
+      "url": "https://store.steampowered.com/app/5149680/Kiosco_Simulator/?snr=1_7_7_comingsoon_150_14",
       "dateLabel": "11 Dec, 2026",
-      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5433480/6d4e4d8bd64239645897b627afd2a49eb8ed064c/capsule_231x87.jpg?t=1796890576",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5149680/960d99336a6324fedc491371e1339ce80c34e119/capsule_231x87.jpg?t=1796767340",
       "categories": [
-        "Gündelik"
+        "Simülasyon"
+      ]
+    },
+    {
+      "id": "steam-news-b02547dfe",
+      "title": "Melted Valor: The Plastic Crusade",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/4559100/Melted_Valor_The_Plastic_Crusade/?snr=1_7_7_comingsoon_150_15",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4559100/c947813227c47be07836a247982eabf438c68f71/capsule_231x87.jpg?t=1796880141",
+      "categories": [
+        "Aksiyon",
+        "Tek Oyunculu",
+        "Macera"
+      ]
+    },
+    {
+      "id": "steam-news-6a8d14458",
+      "title": "HITLER BACKROOMS",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/5415420/HITLER_BACKROOMS/?snr=1_7_7_comingsoon_150_16",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5415420/ed07140f8e07b7f576c8058aa9f11f4d974fc0a8/capsule_231x87.jpg?t=1796781862",
+      "categories": [
+        "Korku",
+        "Çok Oyunculu",
+        "Macera",
+        "Aksiyon"
+      ]
+    },
+    {
+      "id": "steam-news-0de63d0f9",
+      "title": "Five Powers",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/5734040/Five_Powers/?snr=1_7_7_comingsoon_150_17",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5734040/c7ce7ee7f05c4542634e7542205482ed3b9d162a/capsule_231x87.jpg?t=1796760260",
+      "categories": [
+        "Aksiyon",
+        "Macera"
+      ]
+    },
+    {
+      "id": "steam-news-7266b2fb5",
+      "title": "HOLE.",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/5648870/HOLE/?snr=1_7_7_comingsoon_150_18",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5648870/1a05c825adebbc8fa52853400f64a4474a44df28/capsule_231x87.jpg?t=1796161644",
+      "categories": [
+        "Gündelik",
+        "Aksiyon",
+        "Simülasyon",
+        "Spor"
+      ]
+    },
+    {
+      "id": "steam-news-27d20168e",
+      "title": "Seconds to Midnight: Definitive Edition",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/5400420/Seconds_to_Midnight_Definitive_Edition/?snr=1_7_7_comingsoon_150_19",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5400420/fb347799e0987b916868fa9268fe76fcc9f7c1f8/capsule_231x87.jpg?t=1796417218",
+      "categories": [
+        "Aksiyon"
+      ]
+    },
+    {
+      "id": "steam-news-1c1f8178f",
+      "title": "Simora Town: Life & Business Simulator",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/5037360/Simora_Town_Life_Business_Simulator/?snr=1_7_7_comingsoon_150_20",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5037360/d07a5a0695cef0c156947ba18eb334e702e6e54e/capsule_231x87.jpg?t=1796309297",
+      "categories": [
+        "Simülasyon"
+      ]
+    },
+    {
+      "id": "steam-news-dceaa80ab",
+      "title": "Tribes",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/3551950/Tribes/?snr=1_7_7_comingsoon_150_21",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3551950/343c6371bc4f54bd2ef55e6f128d46985c9bf1d2/capsule_231x87.jpg?t=1796999774",
+      "categories": [
+        "Strateji"
+      ]
+    },
+    {
+      "id": "steam-news-03c1377c5",
+      "title": "Random Dungeon Game : Shattered Realms",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/2189260/Random_Dungeon_Game_Shattered_Realms/?snr=1_7_7_comingsoon_150_22",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2189260/bec0cee9d797eed2d4e6f3877723125e48bf52f4/capsule_231x87.jpg?t=1796663402",
+      "categories": [
+        "Aksiyon",
+        "Macera",
+        "Tek Oyunculu"
+      ]
+    },
+    {
+      "id": "steam-news-afe399618",
+      "title": "Rick Henderson: Eternal Arena",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/3964000/Rick_Henderson_Eternal_Arena/?snr=1_7_7_comingsoon_150_23",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3964000/3ac0ccbd330aef6465042c62b530578e867aece9/capsule_231x87.jpg?t=1796549810",
+      "categories": [
+        "Aksiyon"
+      ]
+    },
+    {
+      "id": "steam-news-9b895433f",
+      "title": "Afterglow",
+      "kind": "coming_soon",
+      "url": "https://store.steampowered.com/app/4522450/Afterglow/?snr=1_7_7_comingsoon_150_24",
+      "dateLabel": "11 Dec, 2026",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4522450/91f9048c3579a976665641d8cb4a8c01a8e4dd00/capsule_231x87.jpg?t=1796754344",
+      "categories": [
+        "Yarış",
+        "Aksiyon"
       ]
     },
     {
